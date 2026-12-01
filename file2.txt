@@ -1,7 +1,11 @@
 this is my file two for git course
 adding more content to file 2
 working on file 2.
+<<<<<<< HEAD
 iam devika.
+=======
+iam disha.
+>>>>>>> bug-fix
 add another marketing message section
 add footer note.
 2026 is coming.
